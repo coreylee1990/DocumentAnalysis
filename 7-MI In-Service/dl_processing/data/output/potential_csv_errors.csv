@@ -1,0 +1,5 @@
+Operator Name,Type,Extracted Value,CSV Value,Similarity,Recommendation
+Cotton Angela,expiration_date,05/15/2028,05/15/2027,N/A,CSV expiration date may be outdated
+Flennoy Kristian,license_number,E450478066275,F450478066275,92.3%,Check license number in CSV
+Paynesjr Thomas,license_number,R520792015209,P520792015709,84.6%,Check license number in CSV
+Robinson Pamela,license_number,R752676139258,R152676139258,92.3%,Check license number in CSV

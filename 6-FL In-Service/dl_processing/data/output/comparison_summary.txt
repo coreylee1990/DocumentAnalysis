@@ -1,0 +1,15 @@
+Comparison Summary
+=================
+
+Total operators processed: 30
+Total operators in CSV: 34
+Operators matched: 30
+DL matches: 11
+DL mismatches: 8
+Expiration date matches: 9
+Expiration date mismatches: 7
+Expired licenses: 5
+Licenses expiring soon: 0
+Operators not found in CSV: 0
+Operators not found in extracted data: 4
+Potential CSV errors: 6

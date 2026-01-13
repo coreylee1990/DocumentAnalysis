@@ -1,0 +1,7 @@
+type,operator,extracted,csv,similarity,recommendation
+expiration_date,Aguilar Angel,07/29/2028,03/01/2023,N/A,CSV expiration date may be outdated
+license_number,Bradshaw George,B632316731060,b632316731060,100.0%,Check license number in CSV
+license_number,Castro Eliezer,C236200792430,c236200792430,100.0%,Check license number in CSV
+license_number,Chattou Mohammed,C300540924700,c300540924700,100.0%,Check license number in CSV
+license_number,Inman Eric,L550210831090,i550210831090,92.3%,Check license number in CSV
+license_number,Solis Jency,S422421930620,s422421930620,100.0%,Check license number in CSV

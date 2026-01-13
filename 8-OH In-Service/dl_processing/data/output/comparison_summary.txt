@@ -1,0 +1,23 @@
+Ohio Driver's License Comparison Summary
+========================================
+Total Extracted: 20
+Total Csv: 23
+Matches: 19
+Dl Matches: 11
+Dl Mismatches: 2
+Exp Matches: 7
+Exp Mismatches: 4
+Expired Licenses: 4
+Expiring Soon: 1
+Not Found In Csv: 1
+Not Found In Extracted: 4
+Potential Csv Errors: 3
+
+--- Operators Not Found in CSV ---
+- Savinonmorillo Judith
+
+--- Operators in CSV Not Found in Extracted Data ---
+- Savinon Morillo Judith
+- Wiafe Daniel
+- Blalock David
+- Osei Owusu Francis

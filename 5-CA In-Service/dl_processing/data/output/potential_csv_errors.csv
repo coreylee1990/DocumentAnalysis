@@ -1,0 +1,4 @@
+Operator Name,Type,Extracted Value,CSV Value,Similarity,Recommendation
+Buffington Daniel,expiration_date,12/06/2028,12/06/2023,N/A,CSV expiration date may be outdated
+Mainess Ryan,license_number,Y6806901,y6806901,100.0%,Check license number in CSV
+Mollique Romesha,license_number,E2536880,e2536880,100.0%,Check license number in CSV

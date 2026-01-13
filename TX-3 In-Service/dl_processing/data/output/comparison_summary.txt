@@ -1,0 +1,14 @@
+=== DRIVER LICENSE COMPARISON SUMMARY ===
+
+Total extracted operators: 99
+Total CSV operators: 103
+Matched operators: 96 (97.0%)
+License number matches: 86 (89.6% of matches)
+License number mismatches: 10 (10.4% of matches)
+Expiration date matches: 73 (76.0% of matches)
+Expiration date mismatches: 21 (21.9% of matches)
+Potential CSV errors: 9 (9.4% of matches)
+Operators not found in CSV: 3 (3.0% of extracted)
+Operators not found in extracted data: 7 (6.8% of CSV)
+Operators with expired licenses: 14 (14.1% of extracted)
+Operators with licenses expiring within 90 days: 3 (3.0% of extracted)

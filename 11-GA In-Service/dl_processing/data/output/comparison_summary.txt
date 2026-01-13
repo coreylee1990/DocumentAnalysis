@@ -1,0 +1,9 @@
+Comparison Summary
+=================
+
+Total operators processed: 35
+Total operators in reference: 36
+Operators matched: 19
+DL mismatches: 16
+Operators not found in reference: 0
+Operators not found in extracted data: 1

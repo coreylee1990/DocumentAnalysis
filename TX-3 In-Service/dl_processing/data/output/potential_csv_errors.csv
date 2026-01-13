@@ -1,0 +1,10 @@
+Operator Name,Type,Extracted Value,CSV Value,Similarity,Recommendation
+Behre Henok,expiration_date,12/02/2032,12/02/2031,N/A,CSV expiration date may be outdated
+Boyd Keylon,license_number,36764084,36764094,87.5%,Check license number in CSV
+Griffin Jr Ulysses,license_number,14162274,14162474,87.5%,Check license number in CSV
+Haney Natalie Nicole,license_number,33514454,35514454,87.5%,Check license number in CSV
+Miller Chadwick,expiration_date,08/25/2025,08/24/2025,N/A,CSV expiration date may be outdated
+Mpiana Zainab,license_number,25468632,24568632,75.0%,Check license number in CSV
+Oakes David,expiration_date,09/17/2026,05/12/2026,N/A,CSV expiration date may be outdated
+Paskalev Miroslav,license_number,43497106,04497106,75.0%,Check license number in CSV
+Smith Ebony,license_number,36028532,36028632,87.5%,Check license number in CSV

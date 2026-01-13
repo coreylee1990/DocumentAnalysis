@@ -1,0 +1,21 @@
+Operator Name,Type,Extracted Value,CSV Value,Similarity,Recommendation
+Alabed Mahmoud,license_number,31402420,31462420,87.5%,Check license number in CSV
+Alabed Mahmoud,expiration_date,03/10/2020,06/07/2016,N/A,CSV expiration date may be outdated
+Amrom Khogali,license_number,31392515,31392545,87.5%,Check license number in CSV
+Babiker Abuzar,expiration_date,11/21/2326,11/22/2026,N/A,CSV expiration date may be outdated
+Bell Ebony,license_number,30136247,30136472,75.0%,Check license number in CSV
+Boughaba Walid,expiration_date,07/19/2026,03/25/2022,N/A,CSV expiration date may be outdated
+Eloirtnani Mohammed,license_number,33101266,3310126,87.5%,Check license number in CSV
+Elzubair Jocks,expiration_date,08/08/7028,06/08/2028,N/A,CSV expiration date may be outdated
+Hamed Mawia,expiration_date,05/07/2029,03/25/2022,N/A,CSV expiration date may be outdated
+Hogwood Michael,license_number,24350938,24350930,87.5%,Check license number in CSV
+Ismaiel Ahmed,expiration_date,04/05/2029,06/07/2026,N/A,CSV expiration date may be outdated
+Johnson Travis,license_number,30522454,30522544,75.0%,Check license number in CSV
+Kehila Ikram,license_number,33994701,33904701,87.5%,Check license number in CSV
+Mansi Anthony,expiration_date,04/17/2029,04/17/2025,N/A,CSV expiration date may be outdated
+Mchenry Antonio,expiration_date,05/16/2074,03/25/2022,N/A,CSV expiration date may be outdated
+Moore Zedra,expiration_date,12/20/2025,03/25/2022,N/A,CSV expiration date may be outdated
+Rodriguez Raycedano,license_number,31804787,31804782,87.5%,Check license number in CSV
+Shater Ali,license_number,34355555,3455555,87.5%,Check license number in CSV
+Taylor Tracy,expiration_date,06/19/2029,06/19/2025,N/A,CSV expiration date may be outdated
+Woodley Colin,expiration_date,08/17/2029,03/25/2022,N/A,CSV expiration date may be outdated
